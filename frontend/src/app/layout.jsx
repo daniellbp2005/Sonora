@@ -41,7 +41,9 @@ export default function RootLayout({ children }) {
 
             <main className="flex-1">
               <SidebarTrigger />
-              {children}
+              <section className="max-w-full h-full p-5">
+                {children}
+              </section>
             </main>
           </SidebarProvider>
         </ThemeProvider>

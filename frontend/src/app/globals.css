@@ -53,6 +53,7 @@
 
 :root {
   --theme-primary: oklch(0.70 0.18 48);
+  --radius: 0.325rem;
 }
 
 /* SONORA — tema padrão */

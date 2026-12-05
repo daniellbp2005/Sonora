@@ -11,12 +11,6 @@ export default function Home() {
   return (
     <>
       <Header />
-      <button
-        onClick={() => setTheme(theme === "sonora" ? "noir" : "sonora")}
-      >
-        Tema atual: {theme}
-      </button>
-      ;
     </>
   )
 }
