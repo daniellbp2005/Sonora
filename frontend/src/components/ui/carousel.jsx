@@ -169,7 +169,7 @@ function CarouselPrevious({
       className={cn(
         "absolute touch-manipulation rounded-full",
         orientation === "horizontal"
-          ? "bottom-2 left-2"
+          ? "bottom-2 right-2"
           : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
         className
       )}

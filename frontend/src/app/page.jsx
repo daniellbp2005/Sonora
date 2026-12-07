@@ -11,14 +11,16 @@ export default function Home() {
   const { theme, setTheme } = useTheme()
 
   return (
+    // grid grid-cols-1 gap-4 lg:grid-cols-3
+    // lg:col-span-2"
     <>
       <Header />
-      <section className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-        <div className="lg:col-span-2">
+      <section className="flex justify-center items-start gap-4 flex-col-reverse lg:flex-row lg:flex-col">
+        <div className="">
           <Carrossel />
           <LancamentosSection />
         </div>
-        <div className="lg:col-span-1">
+        <div className="">
           <CardAside />
         </div>
       </section>

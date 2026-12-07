@@ -40,7 +40,7 @@ export default function RootLayout({ children }) {
             <AppSidebar />
 
             <main className="flex-1">
-              <SidebarTrigger />
+              <SidebarTrigger className="absolute" />
               <section className="max-w-full h-full p-5">
                 {children}
               </section>

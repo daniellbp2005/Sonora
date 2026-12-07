@@ -35,7 +35,7 @@ const genres = [
 
 export default function CardAside() {
     return (
-        <Card className="w-full h-full border-border bg-card">
+        <Card className="w-96 border-border bg-card h-fit">
             <CardHeader className="gap-1">
                 <CardTitle className="font-manrope text-base">
                     Descubra

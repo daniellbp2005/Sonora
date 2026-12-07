@@ -72,13 +72,13 @@ export default function LancamentosSection() {
                     {lancamentos.map((album) => (
                         <CarouselItem
                             key={album.id}
-                            className="basis-1/2 md:basis-1/3 lg:basis-1/4"
+                            className="basis-1/2 md:basis-1/3 xl:basis-1/4"
                         >
                             <div className="p-1">
-                                <Card className="overflow-hidden border-border bg-card">
+                                <Card className="overflow-hidden border-border bg-card p-0">
                                     <CardContent className="flex flex-col gap-3 p-2">
                                         <img
-                                            src={album.capa}
+                                            src="https://placehold.co/300x300"
                                             alt={`Capa do álbum ${album.titulo}`}
                                             className="aspect-square w-full rounded-md object-cover"
                                         />

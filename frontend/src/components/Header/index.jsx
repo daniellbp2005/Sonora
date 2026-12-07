@@ -58,7 +58,7 @@ export function Header() {
   }, []);
 
   return (
-    <div className="flex justify-between items-center">
+    <div className="flex justify-between items-center mb-2">
       <InputGroup className="max-w-sm bg-popover rounded-full">
         <InputGroupInput placeholder="Buscar por artistas, músicas ou álbuns..." className="font-manrope" />
         <InputGroupAddon>
