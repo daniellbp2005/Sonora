@@ -7,13 +7,13 @@ import {
   SidebarHeader,
 } from "@/components/ui/sidebar"
 import { usePathname } from "next/navigation";
-import { House, LibraryBig, ListMusic, Palette, Compass, Settings, Accessibility, CirclePersonArmsSpread, LogOut } from "lucide-react";
+import { House, LibraryBig, ListMusic, Palette, Compass, Settings, Accessibility, CirclePersonArmsSpread, LogOut, Star, Ticket } from "lucide-react";
 import CTASidebar from "../CTA-sidebar";
 
 export function AppSidebar() {
   const url = usePathname();
   return (
-    <Sidebar>
+    <Sidebar >
       <SidebarHeader>
         <h1 className="p-4 font-bold font-grotesk">Sonora</h1>
       </SidebarHeader>
@@ -65,14 +65,14 @@ export function AppSidebar() {
             rounded-md
             text-sm
             transition-all duration-200
-            ${url === "/biblioteca"
+            ${url === "/meusIngressos"
               ? "bg-orange-600/20 text-orange-400 shadow-sm "
               : "text-muted-foreground hover:bg-accent hover:text-foreground"
             }
           `}
             style={{ borderRadius: "6px" }}>
-            <LibraryBig size={18} />
-            <span>Biblioteca</span>
+            <Ticket size={18} />
+            <span>Meus ingressos</span>
           </button>
 
           <button className={`
@@ -82,14 +82,14 @@ export function AppSidebar() {
             rounded-md
             text-sm
             transition-all duration-200
-            ${url === "/playlist"
+            ${url === "/favoritos"
               ? "bg-orange-600/20 text-orange-400 shadow-sm "
               : "text-muted-foreground hover:bg-accent hover:text-foreground"
             }
           `}
             style={{ borderRadius: "6px" }}>
-            <ListMusic size={18} />
-            <span>Playlist</span>
+            <Star size={18} />
+            <span>Favoritos</span>
           </button>
 
           <button className={`

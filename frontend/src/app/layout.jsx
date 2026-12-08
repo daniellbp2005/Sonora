@@ -34,14 +34,14 @@ export default function RootLayout({ children }) {
       data-theme="sonora"
       data-accent="orange"
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col ">
         <ThemeProvider>
           <SidebarProvider>
             <AppSidebar />
 
-            <main className="flex-1">
-              <SidebarTrigger className="absolute" />
-              <section className="max-w-full h-full p-5">
+            <main className="min-w-0 flex-1">
+              <SidebarTrigger className="absolute mt-3"/>
+              <section className="max-w-full h-full p-2">
                 {children}
               </section>
             </main>

@@ -1,4 +1,4 @@
-import { ChevronRight, Disc3, ArrowUpRight } from "lucide-react";
+import { ChevronRight, Disc3, ArrowUpRight, Ticket, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
     Card,
@@ -8,22 +8,10 @@ import {
     CardTitle,
 } from "@/components/ui/card";
 
-const trendingAlbums = [
-    {
-        title: "After Hours",
-        artist: "The Weeknd",
-        color: "bg-red-950",
-    },
-    {
-        title: "HIT ME HARD AND SOFT",
-        artist: "Billie Eilish",
-        color: "bg-cyan-950",
-    },
-    {
-        title: "SOS",
-        artist: "SZA",
-        color: "bg-amber-950",
-    },
+const proximosEventos = [
+    { id: 1, titulo: "Banda Aurora ao vivo", info: "Show · 20 mar · São Paulo", color: "bg-red-950", icon: Ticket },
+    { id: 2, titulo: "Produção musical do zero", info: "Mentoria · 27 mar · Online", color: "bg-cyan-950", icon: GraduationCap },
+    { id: 3, titulo: "Noite Indie", info: "Show · 3 abr · Santo André", color: "bg-amber-950", icon: Ticket },
 ];
 
 const genres = [
@@ -35,7 +23,7 @@ const genres = [
 
 export default function CardAside() {
     return (
-        <Card className="w-96 border-border bg-card h-fit">
+        <Card className="w-full max-w-96 border-border bg-card h-fit">
             <CardHeader className="gap-1">
                 <CardTitle className="font-manrope text-base">
                     Descubra
@@ -52,7 +40,7 @@ export default function CardAside() {
                 <section className="flex flex-col gap-3">
                     <div className="flex items-center justify-between flex-row">
                         <h3 className="font-manrope text-sm font-semibold">
-                            Em alta agora
+                            Shows em alta
                         </h3>
 
                         <div className="flex items-center gap-1">
@@ -67,32 +55,26 @@ export default function CardAside() {
                     </div>
 
                     <ul className="flex flex-col gap-3">
-                        {trendingAlbums.map((album, index) => (
-                            <li
-                                key={album.title}
-                                className="flex items-center gap-2"
-                            >
-                                <div
-                                    className={`flex size-11 shrink-0 items-center justify-center rounded-md ${album.color}`}
-                                >
-                                    <Disc3 className="size-5 text-white/80" />
-                                </div>
+                        {proximosEventos.map((evento) => {
+                            const Icon = evento.icon;
 
-                                <div className="min-w-0 flex-1">
-                                    <p className="truncate font-manrope text-xs font-semibold">
-                                        {album.title}
-                                    </p>
+                            return (
+                                <li key={evento.id} className="flex items-center gap-2">
+                                    <div className={`flex size-11 shrink-0 items-center justify-center rounded-md ${evento.color}`}>
+                                        <Icon className="size-5 text-white/80" />
+                                    </div>
 
-                                    <p className="truncate font-sora text-xs text-muted-foreground">
-                                        {album.artist}
-                                    </p>
-                                </div>
-
-                                <span className="font-manrope text-xs text-muted-foreground">
-                                    0{index + 1}
-                                </span>
-                            </li>
-                        ))}
+                                    <div className="min-w-0 flex-1">
+                                        <p className="truncate font-manrope text-xs font-semibold">
+                                            {evento.titulo}
+                                        </p>
+                                        <p className="truncate font-sora text-xs text-muted-foreground">
+                                            {evento.info}
+                                        </p>
+                                    </div>
+                                </li>
+                            );
+                        })}
                     </ul>
                 </section>
 

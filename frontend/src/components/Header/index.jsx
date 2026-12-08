@@ -1,5 +1,5 @@
 'use client'
-import { Bell, X, Music2, Heart, ListMusic, Check, Search } from "lucide-react";
+import { Bell, X, Music2, Heart, ListMusic, Check, Search, Ticket, GraduationCap } from "lucide-react";
 import {
   InputGroup,
   InputGroupAddon,
@@ -11,24 +11,24 @@ import { useState, useEffect, useRef } from 'react';
 const notificacoes = [
   {
     id: 1,
-    icon: Music2,
-    titulo: "Novo lançamento",
-    descricao: "Seu artista favorito lançou um novo álbum.",
+    icon: Ticket,
+    titulo: "Novo show disponível",
+    descricao: "Banda Aurora anunciou um show em São Paulo.",
     tempo: "Há 10 min",
     nova: true,
   },
   {
     id: 2,
-    icon: Heart,
-    titulo: "Playlist atualizada",
-    descricao: "Sua playlist Favoritas recebeu novas músicas.",
+    icon: GraduationCap,
+    titulo: "Mentoria com poucas vagas",
+    descricao: "Garanta seu lugar em Produção musical do zero.",
     tempo: "Há 2 horas",
     nova: true,
   },
   {
     id: 3,
-    icon: ListMusic,
-    titulo: "Descubra novas músicas",
+    icon: Heart,
+    titulo: "Descubra novos eventos",
     descricao: "Temos algumas recomendações para você.",
     tempo: "Ontem",
     nova: false,
@@ -58,9 +58,9 @@ export function Header() {
   }, []);
 
   return (
-    <div className="flex justify-between items-center mb-2">
+    <div className="flex justify-between items-center mb-2 ml-5">
       <InputGroup className="max-w-sm bg-popover rounded-full">
-        <InputGroupInput placeholder="Buscar por artistas, músicas ou álbuns..." className="font-manrope" />
+        <InputGroupInput placeholder="Buscar shows, artistas ou cidades..." className="font-manrope" />
         <InputGroupAddon>
           <Search />
         </InputGroupAddon>
